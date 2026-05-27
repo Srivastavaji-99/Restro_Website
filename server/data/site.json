@@ -1,0 +1,74 @@
+{
+  "restaurant": {
+    "name": "Bella Vista",
+    "tagline": "Indian, Chinese, Italian & American — Noida"
+  },
+  "heroSlides": [
+    {
+      "id": 1,
+      "title": "Welcome to Bella Vista",
+      "subtitle": "Where every meal tells a story",
+      "image": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1400&q=80"
+    },
+    {
+      "id": 2,
+      "title": "Four Cuisines, One Kitchen",
+      "subtitle": "Indian, Chinese, Italian & American — all prices in ₹",
+      "image": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&q=80"
+    },
+    {
+      "id": 3,
+      "title": "Celebrate With Us",
+      "subtitle": "Pizza, biryani, pasta, burgers & more — dine-in or delivery",
+      "image": "https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1400&q=80"
+    }
+  ],
+  "about": {
+    "title": "Our Story",
+    "paragraphs": [
+      "Founded in Noida, Bella Vista brings together Indian tandoor, Indo-Chinese, authentic Italian pasta & pizza, and classic American grills — all at honest Indian prices.",
+      "From family dinners to office parties, we serve generous portions in a warm, elegant atmosphere. Your table is always ready."
+    ],
+    "highlights": [
+      { "label": "Years of excellence", "value": "5+" },
+      { "label": "Dishes on menu", "value": "45+" },
+      { "label": "Happy guests monthly", "value": "2,500+" }
+    ],
+    "image": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80"
+  },
+  "services": [
+    {
+      "id": "table-booking",
+      "title": "Table Booking",
+      "description": "Book your table online — choose date, time, and guests. We confirm by SMS.",
+      "icon": "table"
+    },
+    {
+      "id": "online-order",
+      "title": "Online Order",
+      "description": "Order biryani, pizza, pasta, burgers & more. Pay on delivery or UPI.",
+      "icon": "cart"
+    },
+    {
+      "id": "home-delivery",
+      "title": "Home Delivery",
+      "description": "Hot food delivered in 30–45 minutes across Noida & nearby sectors.",
+      "icon": "delivery"
+    },
+    {
+      "id": "catering",
+      "title": "Catering",
+      "description": "Weddings, birthdays & corporate events — custom multi-cuisine menus.",
+      "icon": "catering"
+    }
+  ],
+  "contact": {
+    "address": "Sector-62 Near Metro Station, Noida Uttar Pradesh",
+    "phone": "91+ 9810342356",
+    "email": "hello@bellavista.com",
+    "hours": "Mon–Sun: 10:00 AM – 11:30 PM"
+  },
+  "footer": {
+    "summary": "Bella Vista — Indian, Chinese, Italian & American food in Sector 62, Noida. Stone-baked pizza, fresh pasta, grills & biryani. Order online or visit us today."
+  }
+}

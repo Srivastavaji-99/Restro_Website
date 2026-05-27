@@ -1,0 +1,51 @@
+{
+  "byCategory": {
+    "Pizza": [
+      { "id": "extra-cheese", "name": "Extra Cheese", "price": 40 },
+      { "id": "corn", "name": "Sweet Corn", "price": 30 },
+      { "id": "onion", "name": "Extra Onion", "price": 25 },
+      { "id": "jalapeno", "name": "Jalapeño", "price": 35 },
+      { "id": "coldrink", "name": "Cold Drink (300ml)", "price": 40 },
+      { "id": "garlic-bread", "name": "Garlic Bread", "price": 80 }
+    ],
+    "Paratha": [
+      { "id": "mint-chutney", "name": "Mint Chutney", "price": 20 },
+      { "id": "pickle", "name": "Mixed Pickle", "price": 15 },
+      { "id": "curd", "name": "Fresh Curd", "price": 30 },
+      { "id": "dal-gravy", "name": "Dal Gravy", "price": 50 },
+      { "id": "paneer-gravy", "name": "Paneer Gravy", "price": 80 },
+      { "id": "butter-topping", "name": "Extra Butter", "price": 25 }
+    ],
+    "Burgers": [
+      { "id": "extra-patty", "name": "Extra Patty", "price": 120 },
+      { "id": "cheese-slice", "name": "Cheese Slice", "price": 40 },
+      { "id": "fries", "name": "French Fries", "price": 90 },
+      { "id": "coldrink", "name": "Cold Drink", "price": 40 }
+    ],
+    "Pasta": [
+      { "id": "extra-cheese", "name": "Extra Parmesan", "price": 50 },
+      { "id": "garlic-bread", "name": "Garlic Bread", "price": 80 },
+      { "id": "coldrink", "name": "Cold Drink", "price": 40 }
+    ],
+    "Main Course": [
+      { "id": "butter-naan", "name": "Butter Naan", "price": 45 },
+      { "id": "garlic-naan", "name": "Garlic Naan", "price": 55 },
+      { "id": "jeera-rice", "name": "Jeera Rice", "price": 90 },
+      { "id": "raita", "name": "Boondi Raita", "price": 60 },
+      { "id": "salad", "name": "Green Salad", "price": 70 }
+    ],
+    "Starters": [
+      { "id": "extra-chutney", "name": "Extra Chutney", "price": 20 },
+      { "id": "coldrink", "name": "Cold Drink", "price": 40 }
+    ],
+    "Breads": [
+      { "id": "mint-chutney", "name": "Mint Chutney", "price": 20 },
+      { "id": "pickle", "name": "Mixed Pickle", "price": 15 },
+      { "id": "curd", "name": "Fresh Curd", "price": 30 }
+    ]
+  },
+  "default": [
+    { "id": "coldrink", "name": "Cold Drink (300ml)", "price": 40 },
+    { "id": "water-bottle", "name": "Water Bottle", "price": 20 }
+  ]
+}

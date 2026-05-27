@@ -1,0 +1,27 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Test",
+      "email": "t@test.com",
+      "phone": "",
+      "items": [
+        {
+          "id": 1,
+          "name": "Soup",
+          "price": 12.99,
+          "quantity": 1
+        }
+      ],
+      "orderType": "pickup",
+      "address": "",
+      "notes": "",
+      "status": "received",
+      "createdAt": "2026-05-25T14:42:40.356Z",
+      "total": 12.99
+    }
+  ],
+  "bookings": [],
+  "contacts": [],
+  "serviceRequests": []
+}
